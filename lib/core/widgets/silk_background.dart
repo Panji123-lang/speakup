@@ -1,7 +1,6 @@
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import '../theme/app_theme.dart';
 
 class SilkBackground extends StatelessWidget {
   const SilkBackground({required this.child, super.key});
