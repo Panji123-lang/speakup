@@ -13,7 +13,7 @@ class _ReportSheetState extends State<ReportSheet> {
   final TextEditingController _controller = TextEditingController();
   final EncryptionService _encryption = EncryptionService();
 
-  Map<String, String>? _encryptedPreview;
+  EncryptedPayload? _encryptedPreview;
   bool _isEncrypting = false;
 
   Future<void> _encryptReport() async {
@@ -110,8 +110,8 @@ class _ReportSheetState extends State<ReportSheet> {
                   ),
                   const SizedBox(height: 6),
                   Text(
-                    'Nonce: ${_encryptedPreview!['nonce']}\n'
-                    'Data: ${_encryptedPreview!['ciphertext']}',
+                    'Nonce: ${_encryptedPreview!.nonce}\n'
+                    'Data: ${_encryptedPreview!.ciphertext}',
                     maxLines: 4,
                     overflow: TextOverflow.ellipsis,
                     style: const TextStyle(
